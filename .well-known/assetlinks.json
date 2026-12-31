@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.novanandriyono.ismusic",
+      "sha256_cert_fingerprints":
+        ["26:7E:CF:0F:C8:78:AA:1C:A9:6F:22:91:D5:F0:4A:C4:F4:D3:5E:37:EB:60:FD:1B:52:19:99:0D:0A:A8:0C:FD"]
+    }
+  }
+]
